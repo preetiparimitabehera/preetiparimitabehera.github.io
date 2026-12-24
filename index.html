@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preeti Parimita Behera · Portfolio</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px;--paper:#fbfaf6;--ink:#191d1b;--line:#dedfd9;--green:#185c43;--muted:#565e59}html.dark{--paper:#121918;--ink:#f7f5ed;--line:#30413e;--green:#92e3ba;--muted:#bac6c1;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);max-width:1056px;margin:auto;border-inline:1px solid var(--line);font:16px/1.6 system-ui,sans-serif}
+nav,section,header,footer,details,.facts{border-bottom:1px solid var(--line)}nav,footer,.facts,summary,h2{display:flex;align-items:center;gap:24px}nav{background:var(--paper);position:sticky;top:0;z-index:4;padding:0 20px;font-size:14px;height:50px}
+a,button{color:inherit;text-decoration:none;cursor:pointer}a:hover,summary:hover{color:var(--green);text-decoration:underline}button{background:none;border:0;font:inherit;padding:0}nav b{font-size:17px;letter-spacing:-.7px}nav button{margin-left:auto;font-size:23px}
+figure{margin:0;background:linear-gradient(transparent 62%,#061116cc),url(dusk.svg) center/cover;height:clamp(180px,31vw,328px);display:grid;align-items:end;padding:17px;text-align:center;color:white}
+code,small,.facts,em,footer{font:14px/1.6 ui-monospace,Consolas,monospace}small{color:var(--muted);font-size:12px}
+header{display:grid;grid-template-columns:184px 1fr;align-items:center;min-height:188px;padding:10px}
+#photo{position:relative;width:164px;height:164px;border:3px solid var(--paper);outline:1px solid var(--line);border-radius:50%;background:var(--green);color:white;font:bold 40px system-ui}#photo:after{content:"";position:absolute;bottom:12px;right:12px;background:#19bc87;border:3px solid var(--paper);width:13px;height:13px;border-radius:100%}#photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 36%}
+h1{font-size:clamp(25px,3.4vw,39px);letter-spacing:-.055em;line-height:1.12;margin:7px 0;border-block:1px solid var(--line);padding:10px 0}em,span{color:var(--green)}.facts,footer{padding:17px 3%;justify-content:space-between;flex-wrap:wrap;gap:10px}
+section{padding:42px 6%}h2{margin:0 0 20px;font-size:29px;letter-spacing:-1px}h2 em{font-size:15px}p{max-width:69ch;color:var(--muted)}summary{padding:18px 0;font-weight:600;cursor:pointer;list-style:none}summary:after{content:"+";font:22px monospace;margin-left:auto}details[open] summary:after{content:"−"}details p{margin:0 0 20px}footer a{color:var(--green)}
+@media(max-width:620px){nav{gap:14px;padding:0 12px;font-size:13px}header{grid-template-columns:100px 1fr}#photo{width:88px;height:88px;font-size:22px}#photo:after{bottom:2px;right:4px}code,em,.facts{font-size:12px}section{padding:26px 5%}summary{gap:10px}figure{background-position:64%}small{font-size:11px}}
+</style>
+<body id="top"><nav><a href="#top"><b>Preeti.</b></a><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><button aria-label="Toggle light and dark mode" onclick="document.documentElement.classList.toggle('dark')">◐</button><a href="https://github.com/babli-1234">GitHub ↗</a></nav>
+<figure><code>const preeti = { focus: "Finance", background: "Tech", city: "Bengaluru" }</code></figure>
+<header><button id="photo" aria-label="Switch portrait and initials" onclick="this.firstElementChild.hidden=!this.firstElementChild.hidden;this.lastElementChild.hidden=!this.lastElementChild.hidden"><img src="preeti.png" alt="Preeti Parimita Behera"><strong hidden>PB</strong></button><div><small>// hello, world</small><h1>Preeti Parimita Behera<span>.</span></h1><em>MBA Student · Web Developer</em></div></header>
+<div class="facts"><div>RCM Bengaluru · First year</div><div>India · <time></time> IST</div><a href="#work">Selected projects ↓</a></div>
+<section id="about"><h2><em>01</em>About</h2><p>I'm Preeti, a first-year MBA student at RCM Bengaluru. I started out building web applications. Now I’m learning how to use those skills to answer business questions.</p><p>In BankScope, my team and I are exploring a question that sounds simple. How can an investor compare banks when the numbers are scattered across years of annual reports?</p></section>
+<section><h2><em>02</em>Internships</h2>
+<details><summary>Full-stack development · Cisco ThingQbator</summary><p>I worked with MongoDB, Express, Angular and Node.js to build web applications.</p></details>
+<details><summary>UI/UX design · CodSoft</summary><p>I designed interfaces for web and mobile screens, focusing on how people navigate between tasks.</p></details>
+<details><summary>Web development · OctaNet</summary><p>I built responsive pages and checked their performance across browsers.</p></details>
+<details><summary>Software development · SkillCraft Technology</summary><p>I collaborated on development, debugging and deployment.</p></details></section>
+<section id="work"><h2><em>03</em>Selected work</h2>
+<details open><summary>BankScope</summary><p>Our MBA team built a dashboard for comparing Indian banks. Investors and analysts can examine operating costs, profitability and liquidity across financial years.</p></details>
+<details><summary>Enzo AI Mock Interview</summary><p>I designed a practice interview platform that generates questions and gives candidates feedback on their responses.</p></details>
+<details><summary>Social media web application</summary><p>I built a responsive app where users can sign in, share content and interact with each other.</p></details>
+<details><summary>C++ converter</summary><p>I built a small utility for converting units and values in C++.</p></details>
+<p><a href="https://github.com/babli-1234?tab=repositories"><em>Browse my GitHub repositories ↗</em></a></p></section>
+<section id="skills"><h2><em>04</em>Skills</h2><p><b>Development</b> · Java, React, Angular, Node.js, MySQL, MongoDB</p><p><b>Design</b> · Figma, responsive interfaces, AutoCAD</p><p><b>Business research</b> · Bank comparisons, financial ratios, annual reports</p></section>
+<footer>Preeti Parimita Behera <a href="https://github.com/babli-1234">@babli-1234 ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>function tick(){document.querySelector('time').textContent=new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata'})}tick();setInterval(tick,1000)</script></body></html>
